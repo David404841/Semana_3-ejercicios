@@ -1,0 +1,7 @@
+C:\Users\UPN\Desktop\Semana 3 ejercicios\Fundamentos de algoritmos\Semana 3 EJ\obj\Debug\Semana 3 EJ.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\Semana 3 ejercicios\Fundamentos de algoritmos\Semana 3 EJ\obj\Debug\Semana 3 EJ.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\Semana 3 ejercicios\Fundamentos de algoritmos\Semana 3 EJ\bin\Debug\Semana 3 EJ.exe.config
+C:\Users\UPN\Desktop\Semana 3 ejercicios\Fundamentos de algoritmos\Semana 3 EJ\bin\Debug\Semana 3 EJ.exe
+C:\Users\UPN\Desktop\Semana 3 ejercicios\Fundamentos de algoritmos\Semana 3 EJ\bin\Debug\Semana 3 EJ.pdb
+C:\Users\UPN\Desktop\Semana 3 ejercicios\Fundamentos de algoritmos\Semana 3 EJ\obj\Debug\Semana 3 EJ.exe
+C:\Users\UPN\Desktop\Semana 3 ejercicios\Fundamentos de algoritmos\Semana 3 EJ\obj\Debug\Semana 3 EJ.pdb
